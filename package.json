@@ -1,7 +1,7 @@
 {
   "name": "@nlbs/kaomoji",
   "version": "0.2.0",
-  "packageManager": "pnpm@12.9.1",
+  "packageManager": "pnpm@12.26.0",
   "description": "Minimalist kaomoji for Nanoo Labs documentation",
   "type": "module",
   "main": "dist/index.js",
